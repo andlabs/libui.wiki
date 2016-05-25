@@ -5,6 +5,7 @@ Language | Bindings
 **C#/.NET** | [LibUI.Binding](https://github.com/NattyNarwhal/LibUI.Binding)
 **Crystal** | [libui.cr](https://github.com/Fusion/libui.cr)
 **D** | [DerelictLibui](https://github.com/Extrawurst/DerelictLibui)
+**Go** | See [ui](https://github.com/andlabs/ui)
 **Haskell** | [libui-haskell](https://github.com/ajnsit/libui-haskell)
 **Javascript** | [libui.js](https://github.com/mavenave/libui.js), [libui-node](https://github.com/parro-it/libui-node)
 **Lua** | [libuilua](https://github.com/zevv/libuilua), [libui-lua](https://github.com/mdombroski/libui-lua)
