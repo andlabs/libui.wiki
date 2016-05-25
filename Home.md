@@ -9,5 +9,6 @@ Language | Bindings
 **Haskell** | [libui-haskell](https://github.com/ajnsit/libui-haskell)
 **Javascript** | [libui.js](https://github.com/mavenave/libui.js), [libui-node](https://github.com/parro-it/libui-node)
 **Lua** | [libuilua](https://github.com/zevv/libuilua), [libui-lua](https://github.com/mdombroski/libui-lua)
+**Python** | [pylibui](https://github.com/joaoventura/pylibui)
 **Ruby** | [libui-ruby](https://github.com/jamescook/libui-ruby)
 **Rust** | [libui-rs](https://github.com/pcwalton/libui-rs)
